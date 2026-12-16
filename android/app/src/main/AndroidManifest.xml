@@ -15,7 +15,7 @@
         </intent>
     </queries>    
     <application
-        android:label="rssreader"
+        android:label="rssread"
         android:usesCleartextTraffic="true"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">

@@ -13,3 +13,4 @@ Alternatively try search engines by adding `rss feed page` to your search keywor
 ## TODO
 
 * podcast episode card theming
+* swipe right to keep
